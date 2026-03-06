@@ -1,0 +1,26 @@
+{
+
+  "type": "module",
+
+  "scripts": {
+
+    "build": "npx tsc",
+
+    "start": "node dist/main.js",
+
+    "dev": "npx tsc && node dist/main.js",
+
+    "test": "vitest --run"
+
+  },
+
+  "devDependencies": {
+
+    "typescript": "^5.9.3",
+
+    "vitest": "^4.0.18"
+
+  }
+
+}
+
